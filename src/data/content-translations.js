@@ -57,7 +57,7 @@ const contentEnglish = {
     soft: ["Independent", "Communication", "Time management", "Quick learner"],
     languages: [
       { name: "Indonesian", level: "Native" },
-      { name: "English", level: "Beginner" },
+      { name: "English", level: "Intermediate" },
       { name: "Mandarin", level: "Beginner" },
     ],
   },

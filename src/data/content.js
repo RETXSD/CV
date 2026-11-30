@@ -103,7 +103,7 @@ export const content = {
     soft: ["Mandiri", "Komunikasi", "Manajemen waktu", "Cepat belajar"],
     languages: [
       { name: "Indonesia", level: "Bahasa ibu" },
-      { name: "Inggris", level: "Beginner" },
+      { name: "Inggris", level: "Intermediate" },
       { name: "Mandarin", level: "Beginner" },
     ],
   },
